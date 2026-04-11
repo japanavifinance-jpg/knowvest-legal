@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowvest — Privacy Policy & Terms of Use v2.0</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    background: #f5f4f0;
+    color: #2c2c2a;
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: #0d0f1a;
+    padding: 28px 24px 24px;
+    text-align: center;
+    border-bottom: 3px solid #0f6e56;
+  }
+  .site-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #4ade80;
+    letter-spacing: 0.08em;
+    margin-bottom: 4px;
+  }
+  .site-header .subtitle {
+    font-size: 14px;
+    color: #9ba3c4;
+  }
+  .site-header .meta {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .meta-badge {
+    background: #111425;
+    border: 1px solid #2a2d3e;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #9ba3c4;
+  }
+  .blue-note {
+    margin-top: 14px;
+    background: #0f1e2e;
+    border: 1px solid #1e3a5a;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 13px;
+    color: #60a5fa;
+    display: inline-block;
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+  }
+
+  /* ── TOC ── */
+  .toc {
+    background: #fff;
+    border: 1px solid #e0ded7;
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+  }
+  .toc h2 { font-size: 14px; font-weight: 600; color: #888780; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 14px; }
+  .toc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
+  .toc a { font-size: 13px; color: #0f6e56; text-decoration: none; display: block; padding: 3px 0; }
+  .toc a:hover { text-decoration: underline; }
+  .toc .toc-part { font-size: 12px; font-weight: 600; color: #888780; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 10px; margin-bottom: 4px; grid-column: 1 / -1; }
+  @media (max-width: 540px) { .toc-cols { grid-template-columns: 1fr; } }
+
+  /* ── PART BANNER ── */
+  .part-banner {
+    background: linear-gradient(135deg, #0f6e56 0%, #085041 100%);
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin: 36px 0 28px;
+    text-align: center;
+  }
+  .part-banner h2 { font-size: 20px; font-weight: 600; color: #fff; letter-spacing: 0.03em; }
+  .part-banner p { font-size: 13px; color: #9fe1cb; margin-top: 4px; }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 36px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0f6e56;
+    border-bottom: 2px solid #e1f5ee;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+    scroll-margin-top: 24px;
+  }
+  .section-subtitle {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin: 16px 0 8px;
+  }
+  p { margin-bottom: 10px; }
+  ul { margin: 8px 0 10px 20px; }
+  li { margin-bottom: 6px; }
+
+  /* ── NEW/CHANGED (blue) ── */
+  .new { color: #1d5fa8; }
+  .new-block {
+    background: #eff6ff;
+    border-left: 3px solid #3b82f6;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #1d4ed8;
+  }
+  .new-block strong { color: #1e3a8a; }
+
+  /* ── WARNING / IMPORTANT ── */
+  .important {
+    background: #fff7ed;
+    border-left: 3px solid #f59e0b;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    font-size: 14px;
+    color: #92400e;
+  }
+  .caps-block {
+    background: #f8f7f5;
+    border: 1px solid #d3d1c7;
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: #2c2c2a;
+    margin: 10px 0;
+    font-weight: 500;
+  }
+
+  /* ── TABLE ── */
+  .policy-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; }
+  .policy-table th {
+    background: #e1f5ee;
+    color: #085041;
+    font-weight: 600;
+    padding: 10px 14px;
+    text-align: left;
+    border: 1px solid #9fe1cb;
+  }
+  .policy-table td {
+    padding: 9px 14px;
+    border: 1px solid #e0ded7;
+    vertical-align: top;
+  }
+  .policy-table tr:nth-child(even) td { background: #f9f9f7; }
+  .policy-table td.blue { color: #1d4ed8; }
+
+  /* ── APPENDIX / TODO ── */
+  .appendix { background: #fff; border: 1px solid #e0ded7; border-radius: 14px; padding: 24px 28px; margin-top: 36px; }
+  .appendix-title { font-size: 20px; font-weight: 700; color: #0f6e56; margin-bottom: 4px; }
+  .appendix-sub { font-size: 13px; color: #888780; margin-bottom: 20px; }
+  .todo-group { margin-bottom: 20px; }
+  .todo-group-title { font-size: 15px; font-weight: 600; color: #1a1a2e; margin-bottom: 8px; padding-bottom: 4px; border-bottom: 1px solid #e0ded7; }
+  .todo-item {
+    display: flex;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    font-size: 13.5px;
+    align-items: flex-start;
+  }
+  .todo-item.critical { background: #fef2f2; }
+  .todo-item.planned { background: #eff6ff; }
+  .todo-item.marketing { background: #f0fdf4; }
+  .todo-badge {
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .badge-critical { background: #fee2e2; color: #991b1b; }
+  .badge-planned { background: #dbeafe; color: #1e40af; }
+  .badge-marketing { background: #dcfce7; color: #166534; }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    text-align: center;
+    padding: 28px 20px;
+    border-top: 1px solid #e0ded7;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #888780;
+  }
+  .doc-footer strong { color: #0f6e56; }
+  .legal-warning {
+    display: inline-block;
+    margin-top: 10px;
+    background: #fef2f2;
+    border: 1px solid #fca5a5;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 12px;
+    color: #991b1b;
+  }
+
+  /* ── BACK TO TOP ── */
+  .back-to-top {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #0f6e56;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-decoration: none;
+  }
+  .back-to-top:hover { background: #085041; }
+
+  @media (max-width: 600px) {
+    .site-header h1 { font-size: 24px; }
+    .container { padding: 20px 14px 48px; }
+    .policy-table { font-size: 12px; }
+    .policy-table th, .policy-table td { padding: 7px 10px; }
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- HEADER -->
+<header class="site-header">
+  <h1>KNOWVEST</h1>
+  <p class="subtitle">Privacy Policy &amp; Terms of Use</p>
+  <div class="meta">
+    <span class="meta-badge">Version 2.0 (Revised)</span>
+    <span class="meta-badge">Effective: April 2026</span>
+    <span class="meta-badge">Governing Law: Japan</span>
+    <span class="meta-badge">Language: English</span>
+  </div>
+  <div><span class="blue-note">&#9432; Text shown in <strong>blue</strong> indicates revised or newly added content from the v1.0 review.</span></div>
+</header>
+
+<div class="container">
+
+  <!-- TABLE OF CONTENTS -->
+  <nav class="toc">
+    <h2>Table of Contents</h2>
+    <div class="toc-cols">
+      <div class="toc-part">Part I — Privacy Policy</div>
+      <div></div>
+      <a href="#s1">1. Introduction &amp; Operator Identity</a>
+      <a href="#s2">2. Scope of This Policy</a>
+      <a href="#s3">3. Personal Information We Collect</a>
+      <a href="#s4">4. Purpose of Use</a>
+      <a href="#s5">5. Third-Party Data Processors</a>
+      <a href="#s6">6. Cross-Border Transfer</a>
+      <a href="#s7">7. Data Retention &amp; Deletion</a>
+      <a href="#s8">8. Security Measures</a>
+      <a href="#s9">9. Your Rights Under APPI</a>
+      <a href="#s10">10. Children's Privacy</a>
+      <a href="#s11">11. Cookies &amp; Tracking</a>
+      <a href="#s12">12. Changes to This Policy</a>
+      <a href="#s13">13. Contact &amp; Complaints</a>
+      <div class="toc-part">Part II — Terms of Use</div>
+      <div></div>
+      <a href="#s14">14. Agreement to Terms</a>
+      <a href="#s15">15. Description of the Service</a>
+      <a href="#s16">16. Eligibility</a>
+      <a href="#s17">17. Financial Regulatory Compliance (FIEA)</a>
+      <a href="#s18">18. NISA Information Disclaimer</a>
+      <a href="#s19">19. User Obligations &amp; Prohibited Conduct</a>
+      <a href="#s20">20. Intellectual Property</a>
+      <a href="#s21">21. Disclaimer of Warranties</a>
+      <a href="#s22">22. Limitation of Liability</a>
+      <a href="#s23">23. Indemnification</a>
+      <a href="#s24">24. Subscription &amp; Payment Terms</a>
+      <a href="#s25">25. Service Availability &amp; Modifications</a>
+      <a href="#s26">26. Termination</a>
+      <a href="#s27">27. Governing Law &amp; Dispute Resolution</a>
+      <a href="#s28">28. General Provisions</a>
+      <a href="#s29">29. Contact Information</a>
+      <div class="toc-part">Appendix</div>
+      <div></div>
+      <a href="#appendix">Developer &amp; Operator To-Do List</a>
+    </div>
+  </nav>
+
+  <!-- ══ PART I ══ -->
+  <div class="part-banner">
+    <h2>PART I — PRIVACY POLICY</h2>
+    <p>Act on the Protection of Personal Information (APPI / 個人情報保護法) Compliant</p>
+  </div>
+
+  <!-- S1 -->
+  <div class="section" id="s1">
+    <h2 class="section-title">1. Introduction and Operator Identity</h2>
+    <p>Knowvest (hereinafter "the App," "we," "us," or "our") is an AI-powered investment companion application designed to help expatriates residing in Japan understand their NISA (Nippon Individual Savings Account) investment portfolios. The App provides OCR-based fund name detection, AI-generated educational summaries, general volatility category indicators, and estimated future value projections.</p>
+    <p>This Privacy Policy governs the collection, use, storage, disclosure, and deletion of personal information by the Operator in connection with your use of the App. It has been drafted in compliance with the Act on the Protection of Personal Information (APPI, Act No. 57 of 2003, as amended in 2022), the Payment Services Act (PSA / 資金決済法), the Financial Instruments and Exchange Act (FIEA / 金融商品取引法), and applicable guidelines issued by the Personal Information Protection Commission (PPC) of Japan.</p>
+    <p class="new">Business Operator Information (required under APPI Article 24 for lawful data processing and cross-border transfer notifications):</p>
+    <table class="policy-table">
+      <tr><td><strong>App Name</strong></td><td>Knowvest</td></tr>
+      <tr><td><strong>Operator</strong></td><td>[Your Name / Company Name]</td></tr>
+      <tr><td><strong>Address</strong></td><td>[Your Registered Address in Japan]</td></tr>
+      <tr><td><strong>Contact Email</strong></td><td class="blue">[privacy@knowvest.app or your dedicated privacy email]</td></tr>
+      <tr><td><strong>Effective Date</strong></td><td>April 2026</td></tr>
+      <tr><td><strong>Version</strong></td><td>2.0</td></tr>
+      <tr><td><strong>Governing Law</strong></td><td>Laws of Japan</td></tr>
+    </table>
+  </div>
+
+  <!-- S2 -->
+  <div class="section" id="s2">
+    <h2 class="section-title">2. Scope of This Policy</h2>
+    <p>This Privacy Policy applies to all users of the Knowvest application, including:</p>
+    <ul>
+      <li>Users who access the App via iOS, Android, or web browser</li>
+      <li>Users who create an account through Firebase Authentication (Google LLC's identity service)</li>
+      <li>Users who utilize the OCR scanner feature to upload brokerage screenshots</li>
+      <li>Users who interact with AI-generated fund summaries and NISA tracking features</li>
+    </ul>
+    <p>This Policy does not apply to third-party websites or services linked from within the App. <strong>Knowvest accepts no liability for the content, privacy practices, or data handling of any third-party service you access through links in the App.</strong> Users are encouraged to review the privacy policies of any external services they access.</p>
+  </div>
+
+  <!-- S3 -->
+  <div class="section" id="s3">
+    <h2 class="section-title">3. Personal Information We Collect</h2>
+    <h3 class="section-subtitle">3.1 Information You Provide Directly</h3>
+    <ul>
+      <li>Account registration data: email address and display name, collected via Firebase Authentication (Google LLC's cloud-based identity and authentication service)</li>
+      <li>Profile preferences: language settings, notification preferences, and display configurations</li>
+      <li>Manually entered portfolio data: fund names, NISA quota amounts, cash balances, and dates of entry</li>
+    </ul>
+    <h3 class="section-subtitle">3.2 Information Collected Automatically</h3>
+    <ul>
+      <li>Device information: device type, operating system version, unique device identifiers (UDID/advertising ID)</li>
+      <li>Usage analytics: pages visited, features used, time spent in-app, button interactions (anonymized and aggregated)</li>
+      <li class="new">Error and crash logs: technical error reports via Firebase Crashlytics to assist with debugging and service improvement</li>
+      <li>IP address and approximate geographic location (country/region level only)</li>
+      <li class="new">Push notification tokens, if you enable notifications</li>
+    </ul>
+    <h3 class="section-subtitle">3.3 Information Collected via OCR Scanner</h3>
+    <p>When you use the OCR (Optical Character Recognition) scanner feature:</p>
+    <ul>
+      <li>You upload a screenshot of your brokerage account or investment statement</li>
+      <li>The App transmits the image via encrypted connection to Google Cloud for text extraction of fund names, amounts, and dates</li>
+      <li>The original image is processed transiently and is NOT stored on Knowvest's servers. However, Google's processing infrastructure may temporarily buffer the image. See Section 5.2 for Google's data handling terms.</li>
+      <li>Only the extracted text (specifically, fund names) is transmitted to Google Gemini AI for generating educational summaries</li>
+    </ul>
+    <div class="new-block"><strong>Important — User Responsibility:</strong> The App is designed to extract only fund name text. However, Knowvest does not apply automated filtering to remove account numbers or personal identifiers from screenshots. You are solely responsible for ensuring screenshots do not contain sensitive personal information before uploading. We strongly recommend cropping screenshots to show only the fund portfolio section.</div>
+  </div>
+
+  <!-- S4 -->
+  <div class="section" id="s4">
+    <h2 class="section-title">4. Purpose of Use of Personal Information</h2>
+    <p>In accordance with Article 17 of the APPI, we specify the following purposes for which we use your personal information:</p>
+    <table class="policy-table">
+      <thead><tr><th>Purpose</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Service Provision</strong></td><td>To operate, maintain, and improve the App and deliver AI-powered educational fund summaries</td></tr>
+        <tr><td><strong>Account Management</strong></td><td>To authenticate your identity via Firebase Authentication, manage your account, and ensure security</td></tr>
+        <tr><td><strong>OCR &amp; AI Processing</strong></td><td>To extract fund name text from your screenshots and generate educational summaries via Google Gemini AI</td></tr>
+        <tr><td><strong>NISA Tracking</strong></td><td>To calculate and display your NISA quota usage and portfolio visualization history</td></tr>
+        <tr><td><strong>Customer Support</strong></td><td>To respond to your inquiries, complaints, and support requests</td></tr>
+        <tr><td><strong>Legal Compliance</strong></td><td>To fulfill obligations under APPI, FIEA, PSA, and other applicable laws</td></tr>
+        <tr><td><strong>Service Improvement</strong></td><td>To analyze anonymized usage patterns and crash reports to improve app features</td></tr>
+        <tr><td><strong>Notifications</strong></td><td>To send service-related alerts, updates, and optional educational content (only if you enable notifications)</td></tr>
+      </tbody>
+    </table>
+    <p>We will not use your personal information for any purpose other than those listed above without obtaining your prior consent, except as required by law.</p>
+  </div>
+
+  <!-- S5 -->
+  <div class="section" id="s5">
+    <h2 class="section-title">5. Third-Party Data Processors</h2>
+    <p>To provide the App's services, we engage the following third-party data processors. Each has been evaluated for data protection standards consistent with APPI requirements for third-party provision (Article 24, APPI):</p>
+    <h3 class="section-subtitle">5.1 Google Firebase (Google LLC)</h3>
+    <ul>
+      <li class="new">Purpose: User authentication (Firebase Auth), secure cloud database storage of portfolio data (Firestore), crash reporting (Firebase Crashlytics), and app hosting</li>
+      <li>Data transmitted: Email address, display name, portfolio entries, app state data, crash logs, device identifiers</li>
+      <li>Data location: Google Cloud servers (may include servers outside Japan; cross-border transfer governed by Google's Data Processing Addendum and standard contractual clauses)</li>
+      <li>Privacy reference: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
+    </ul>
+    <h3 class="section-subtitle">5.2 Google Gemini AI (Google LLC)</h3>
+    <ul>
+      <li>Purpose: Analysis of extracted fund name text to generate educational summaries and general volatility category indicators for informational purposes only</li>
+      <li>Data transmitted: Fund names extracted via OCR only. Knowvest does not intentionally transmit personally identifiable information (account numbers, user names, or balances) to Gemini AI.</li>
+    </ul>
+    <div class="new-block"><strong>⚠ Gemini API Data Retention Warning:</strong> Users on the free tier of the Gemini API should be aware that Google may use submitted data (including fund name queries) to improve its AI models unless you opt out. Knowvest uses the Gemini API subject to Google's terms. We recommend reviewing Google's Gemini API Terms at <a href="https://ai.google.dev/gemini-api/terms" target="_blank">https://ai.google.dev/gemini-api/terms</a> before using the OCR feature.</div>
+    <h3 class="section-subtitle">5.3 Apple App Store / Google Play Store (Apple Inc. / Google LLC)</h3>
+    <ul>
+      <li class="new">Purpose: App distribution, in-app purchase processing for subscription tiers, crash reporting (Apple Crashlytics / Google Play crash reports), app version management</li>
+      <li class="new">Data transmitted: Device identifiers, purchase receipts, subscription status, app version info. Knowvest does not receive or store your payment card details — all payment data is handled directly by Apple or Google.</li>
+      <li class="new">Additional note: Apple and Google independently collect device and usage data through their platforms under their own privacy policies, which are separate from this Policy. Knowvest has no control over such collection.</li>
+      <li>Privacy references: <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a> and <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+    </ul>
+    <p><strong>We do not sell, rent, lease, or otherwise provide your personal financial data to third-party advertisers, data brokers, or marketing companies under any circumstances.</strong></p>
+  </div>
+
+  <!-- S6 -->
+  <div class="section" id="s6">
+    <h2 class="section-title">6. Cross-Border Transfer of Personal Information</h2>
+    <p>Your personal information may be transferred to and processed in countries outside Japan, specifically the United States, where Google LLC maintains data centers. In accordance with Article 24 of the APPI (cross-border third-party provision rules):</p>
+    <ul>
+      <li class="new">Google LLC maintains cross-border data protection compliance through its Data Processing Addendum (DPA) and standard contractual clauses, which satisfy APPI Article 24 cross-border transfer requirements. Google Cloud's compliance documentation is available at <a href="https://cloud.google.com/privacy/compliance" target="_blank">cloud.google.com/privacy/compliance</a>. By using the App and consenting to this Policy, you acknowledge and consent to this cross-border transfer.</li>
+      <li>You have the right to request information about the personal information protection measures of overseas recipients by contacting us at the address listed in Section 1.</li>
+      <li class="new">If you withdraw consent to cross-border transfer, certain App features (OCR scanning, AI summaries, account management) may become unavailable as they depend on Google's infrastructure.</li>
+    </ul>
+  </div>
+
+  <!-- S7 -->
+  <div class="section" id="s7">
+    <h2 class="section-title">7. Data Retention and Deletion</h2>
+    <h3 class="section-subtitle">7.1 Retention Periods</h3>
+    <ul>
+      <li>Account data (email, display name): Retained for the duration of your account and deleted <span class="new">within 7 business days of account deletion request. This reflects the actual processing time of our deleteUserData system action.</span></li>
+      <li>Portfolio data: Retained for the duration of your account and deleted permanently and immediately via our automated deletion action upon account deletion</li>
+      <li>OCR-processed images: Transiently processed by Google Cloud and not stored on Knowvest servers. Google's own data retention applies during transmission per their API terms.</li>
+      <li>AI-processed text (fund names): Not retained by Knowvest beyond the session. <span class="new">Retained by Google Gemini as per Google's Gemini API data retention policies. Free-tier API usage may result in Google retaining submitted prompts for model training purposes. See Section 5.2 for details.</span></li>
+      <li>Usage analytics (anonymized): Retained for up to 24 months for service improvement purposes. This retention period is consistent with APPI guidelines and general global best practices for anonymized analytics data.</li>
+      <li>Error logs (Firebase Crashlytics): Retained for up to 90 days. This is consistent with global standards including GDPR guidelines for error and diagnostic data.</li>
+    </ul>
+    <h3 class="section-subtitle">7.2 Account Deletion</h3>
+    <p>You may delete your Knowvest account at any time via Settings &gt; Account &gt; Delete Account. Upon deletion:</p>
+    <ul>
+      <li>All portfolio data and account data are permanently and irreversibly deleted from Knowvest's systems via our automated deleteUserData action</li>
+      <li class="new">Note: The OCR consent flag (hasConsentedToOCR) is a planned feature not yet implemented in the current version. This clause will apply once the feature is deployed.</li>
+      <li>Anonymized, non-identifiable usage analytics may be retained as they cannot be linked back to you</li>
+      <li class="new">Deletion confirmation: Account deletion is processed immediately by our system. An automated confirmation mechanism is planned for a future update. Currently, no confirmation email is sent upon deletion. You may contact us to confirm deletion was completed.</li>
+    </ul>
+  </div>
+
+  <!-- S8 -->
+  <div class="section" id="s8">
+    <h2 class="section-title">8. Security Measures</h2>
+    <p>We implement industry-standard technical and organizational security measures to protect your personal information, including:</p>
+    <ul>
+      <li>Encryption in transit: All data transmitted between the App and our servers uses TLS 1.2 or higher, as enforced by default by Firebase and Google Cloud infrastructure</li>
+      <li>Firebase Security Rules: Access to database records is restricted to authenticated users for their own data only</li>
+      <li>No image storage: Original brokerage screenshots are transiently processed and not stored on Knowvest servers</li>
+      <li>Data minimization for AI processing: The App is designed to send only fund name text to Google Gemini. <span class="new">However, Knowvest does not apply automated pre-filtering to remove personal identifiers from uploaded screenshots. Users bear responsibility for screenshot content as described in Section 3.3.</span></li>
+      <li>Access controls: Internal access to user data is restricted to personnel with a documented operational need</li>
+      <li>Vulnerability monitoring: We conduct periodic reviews of our security practices and update them in response to emerging threats</li>
+      <li class="new">Firebase App Check: Implementation of Firebase App Check (to verify only genuine Knowvest app instances access our backend) is planned for a future production update to prevent unauthorized API access.</li>
+    </ul>
+    <div class="new-block"><strong>Data Breach Notification:</strong> Despite these measures, no system is completely immune to security breaches. In the event of a data breach, we will notify you and the PPC in accordance with Article 26 of the APPI (amended 2022). Mandatory breach notification is triggered when: (i) the breach involves sensitive personal information; (ii) the breach may cause financial harm; (iii) the breach was caused with wrongful intent; or (iv) more than 1,000 individuals are affected. Preliminary notification to the PPC is required within 3–5 business days of awareness, followed by a final report within 30 days.</div>
+  </div>
+
+  <!-- S9 -->
+  <div class="section" id="s9">
+    <h2 class="section-title">9. Your Rights Under APPI</h2>
+    <p>As a data subject under the Act on the Protection of Personal Information, you have the following rights:</p>
+    <table class="policy-table">
+      <thead><tr><th>Right</th><th>How to Exercise</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Right to Disclosure</strong></td><td>Request disclosure of what personal information we hold about you. We will respond within 30 days.</td></tr>
+        <tr><td><strong>Right to Correction</strong></td><td class="blue">Fund portfolio data can be corrected by deleting and re-entering records. A dedicated in-app edit feature is planned for a future update. Contact us for corrections to account data.</td></tr>
+        <tr><td><strong>Right to Deletion</strong></td><td>Request deletion of your personal information. Use Settings &gt; Delete Account or contact us.</td></tr>
+        <tr><td><strong>Right to Suspension of Use</strong></td><td>Request we stop using or providing your personal information in specific circumstances as defined under APPI.</td></tr>
+        <tr><td><strong>Right to Object to Third-Party Provision</strong></td><td class="blue">Request we stop providing your data to third parties. Third parties include Google LLC (Firebase and Gemini AI) and Apple Inc./Google LLC (app stores). Note: restricting data sharing with these providers may prevent the App from functioning.</td></tr>
+        <tr><td><strong>Right to Data Portability</strong></td><td class="blue">Portfolio data export in machine-readable format (JSON/CSV) is planned as a future Standard tier feature. Contact us to request a manual export in the interim.</td></tr>
+      </tbody>
+    </table>
+    <p>To exercise any of these rights, contact us at <a href="mailto:privacy@knowvest.app">privacy@knowvest.app</a>. We may request identity verification before processing your request. We will respond within 30 days in accordance with APPI timelines.</p>
+  </div>
+
+  <!-- S10 -->
+  <div class="section" id="s10">
+    <h2 class="section-title">10. Children's Privacy</h2>
+    <p>The App is not directed at children under the age of 13 (or under 16 in jurisdictions with stricter requirements). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information without parental consent, please contact us immediately and we will delete the information promptly.</p>
+  </div>
+
+  <!-- S11 -->
+  <div class="section" id="s11">
+    <h2 class="section-title">11. Cookies and Tracking Technologies</h2>
+    <p>The web version of the App may use the following technologies:</p>
+    <ul>
+      <li>Session cookies: Required for authentication and session management; expire when you close your browser</li>
+      <li>Local storage: <span class="new">The App uses device local storage to store app preferences and session state. The OCR consent flag (hasConsentedToOCR) is a planned feature that will use local storage once implemented.</span></li>
+      <li>Analytics (anonymized): We may use anonymized analytics tools to understand aggregate usage patterns. No individual tracking or behavioral advertising is conducted</li>
+      <li class="new">Third-party advertising cookies: We do not intentionally use third-party advertising cookies. If you detect any unexpected third-party cookies, please report them to us immediately at <a href="mailto:privacy@knowvest.app">privacy@knowvest.app</a> so we can investigate and remediate.</li>
+    </ul>
+  </div>
+
+  <!-- S12 -->
+  <div class="section" id="s12">
+    <h2 class="section-title">12. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. In the event of material changes:</p>
+    <ul>
+      <li>We will notify you via in-app notification <span class="new">(in-app notification system is planned for implementation in a future update)</span> and/or email at least 14 days before the changes take effect</li>
+      <li>Continued use of the App after the effective date constitutes your acceptance of the updated Policy</li>
+      <li>Previous versions of this Policy will be archived. <span class="new">A policy version archive will be maintained on the Knowvest website and made available upon request once the website is launched.</span></li>
+    </ul>
+  </div>
+
+  <!-- S13 -->
+  <div class="section" id="s13">
+    <h2 class="section-title">13. Contact and Complaints</h2>
+    <table class="policy-table">
+      <tr><td><strong>Contact Email</strong></td><td class="blue"><a href="mailto:privacy@knowvest.app">privacy@knowvest.app</a></td></tr>
+      <tr><td><strong>Response Time</strong></td><td>Within 5 business days</td></tr>
+      <tr><td><strong>Languages Accepted</strong></td><td>English and Japanese</td></tr>
+    </table>
+    <p>If you are not satisfied with our response, you have the right to file a complaint with the Personal Information Protection Commission (PPC) of Japan at <a href="https://www.ppc.go.jp/en/" target="_blank">https://www.ppc.go.jp/en/</a>. <strong>This right is legally required to be disclosed under APPI Article 35 and cannot be removed from this Policy.</strong></p>
+  </div>
+
+  <!-- ══ PART II ══ -->
+  <div class="part-banner">
+    <h2>PART II — TERMS OF USE</h2>
+    <p>Effective Date: April 2026 | Governing Law: Japan</p>
+  </div>
+
+  <!-- S14 -->
+  <div class="section" id="s14">
+    <h2 class="section-title">14. Agreement to Terms</h2>
+    <p>By downloading, installing, or using the Knowvest application, you ("User") agree to be legally bound by these Terms of Use ("Terms") and the Privacy Policy set out in Part I of this document. If you do not agree to these Terms, you must immediately cease using the App.</p>
+    <p>These Terms constitute a legally binding agreement between you and the Operator. If you are using the App on behalf of an organization, you represent that you have the authority to bind that organization to these Terms.</p>
+  </div>
+
+  <!-- S15 -->
+  <div class="section" id="s15">
+    <h2 class="section-title">15. Description of the Service</h2>
+    <p>Knowvest is a read-only investment visualization and educational tool. The App provides the following features:</p>
+    <ul>
+      <li>OCR-based detection of fund names from user-uploaded brokerage screenshots</li>
+      <li>AI-generated plain-English explanations of Japanese investment fund names</li>
+      <li class="new">General volatility category indicators based on publicly available fund type classifications (e.g., equity funds are generally subject to greater market price fluctuation than bond funds). These are for educational reference only and do not constitute a formal risk assessment or investment suitability determination.</li>
+      <li>Estimated future value projections based on user-defined assumptions (not guaranteed forecasts; actual results will differ)</li>
+      <li>NISA quota tracking and portfolio balance visualization</li>
+      <li>JapaNavi Take: an AI-generated educational commentary feature</li>
+    </ul>
+    <div class="caps-block">Knowvest is a VISUALIZATION AND EDUCATION TOOL ONLY. It is not a trading platform, investment adviser, securities broker, or financial intermediary of any kind. The App does not execute, manage, or facilitate any financial transactions on your behalf.</div>
+    <div class="new-block"><strong>AI Capability Accuracy Statement:</strong> All AI-generated content within the App is produced by Google Gemini AI based on publicly available fund category information. Knowvest does not overstate or misrepresent the capabilities of its AI systems. The AI performs text-based educational summarization only — it does not perform proprietary algorithmic trading analysis, predictive modeling of specific securities, or personalized portfolio optimization. Any future enhancement to AI capabilities will be accurately described in updated Terms before implementation. This disclosure is made in accordance with emerging global regulatory standards regarding AI transparency in financial applications.</div>
+  </div>
+
+  <!-- S16 -->
+  <div class="section" id="s16">
+    <h2 class="section-title">16. Eligibility</h2>
+    <p>To use the App, you must:</p>
+    <ul>
+      <li>Be at least 18 years of age (or the age of majority in your jurisdiction)</li>
+      <li>Have the legal capacity to enter into a binding agreement</li>
+      <li>Not be prohibited from using the App under the laws of Japan or your country of residence</li>
+      <li>Use the App solely for personal, non-commercial purposes unless a separate commercial agreement has been executed with the Operator</li>
+    </ul>
+  </div>
+
+  <!-- S17 -->
+  <div class="section" id="s17">
+    <h2 class="section-title">17. Financial Regulatory Compliance (FIEA)</h2>
+    <h3 class="section-subtitle">17.1 Non-Registration Statement</h3>
+    <p>Knowvest is NOT registered as a Financial Instruments Business Operator (金融商品取引業者) under Article 29 of the Financial Instruments and Exchange Act (FIEA, Act No. 25 of 1948, as amended). The App does not:</p>
+    <ul>
+      <li>Solicit, recommend, or advise on the purchase or sale of any financial instrument</li>
+      <li>Manage, hold, or intermediate any financial assets on your behalf</li>
+      <li>Execute or facilitate any securities transactions</li>
+      <li>Provide personalized investment advice tailored to your individual financial circumstances</li>
+    </ul>
+    <h3 class="section-subtitle">17.2 Classification as Informational Tool</h3>
+    <p>The App is classified as an informational and educational utility. In accordance with FSA guidelines and FIEA Article 2 interpretations, the AI-generated content within the App:</p>
+    <ul>
+      <li>Summarizes publicly available information about fund categories and general volatility characteristics</li>
+      <li>Does not constitute "Investment Advisory Business" (投資アドバイザリー業務) as defined under FIEA Article 28(3), which requires registration as a Type II Financial Instruments Business Operator</li>
+      <li>Does not constitute "Securities-Related Business" (有価証券関連業務) as defined under FIEA Article 28(8), which requires registration as a Type I Financial Instruments Business Operator</li>
+    </ul>
+    <h3 class="section-subtitle">17.3 Prohibited Output by the AI System</h3>
+    <p>To maintain regulatory compliance, the Operator commits that the AI system powering Knowvest is prompted and technically constrained to never produce output that:</p>
+    <ul>
+      <li>Uses the words "buy," "sell," "should," "recommend," "invest in," or their equivalents as actionable directives directed at a specific user</li>
+      <li>Purports to predict specific future prices or returns with certainty</li>
+      <li>Constitutes a solicitation or offer to deal in financial instruments</li>
+    </ul>
+    <p>All AI-generated content is labeled "Informational Summary" within the App UI and is expressly not a professional financial recommendation.</p>
+    <div class="new-block"><strong>⚖ Lawsuit Risk — AI Washing:</strong> Regulatory bodies globally (including Japan's FSA) and international precedent (e.g., SEC v. Delphia Inc. and SEC v. Global Predictions Inc., March 2024, resulting in penalties of $225,000 and $175,000 respectively) have penalized companies for misrepresenting AI capabilities. Knowvest commits to accurate representation of its AI systems at all times. Any marketing material, App Store descriptions, or social media posts must not overstate the AI's capabilities beyond what is described in these Terms.</div>
+  </div>
+
+  <!-- S18 -->
+  <div class="section" id="s18">
+    <h2 class="section-title">18. NISA Information Disclaimer</h2>
+    <p>The App provides NISA (少額投資非課税制度) eligibility classification and quota tracking features. You acknowledge and agree that:</p>
+    <ul>
+      <li>NISA rules, annual limits, eligible product categories, and tax treatment are subject to change by the Japanese government and the Financial Services Agency</li>
+      <li>The App's NISA classification information may not reflect the most current regulatory status at all times</li>
+      <li>Knowvest's NISA tracking is based on data you manually enter and is not connected to any financial institution's official records</li>
+      <li>You must verify your actual NISA status and quota with your registered financial institution (e.g., Rakuten Securities, SBI Securities) and/or the FSA</li>
+      <li>Knowvest accepts no liability for tax decisions, investment decisions, or financial outcomes based on NISA information displayed in the App</li>
+    </ul>
+  </div>
+
+  <!-- S19 -->
+  <div class="section" id="s19">
+    <h2 class="section-title">19. User Obligations and Prohibited Conduct</h2>
+    <h3 class="section-subtitle">19.1 Your Obligations</h3>
+    <p>You agree to:</p>
+    <ul>
+      <li>Provide accurate information when creating your account and entering portfolio data</li>
+      <li>Keep your login credentials secure and notify us immediately of any unauthorized account access</li>
+      <li>Use the App only for lawful purposes and in accordance with these Terms</li>
+      <li>Comply with all applicable laws and regulations in your jurisdiction when using the App</li>
+    </ul>
+    <h3 class="section-subtitle">19.2 Prohibited Conduct</h3>
+    <p>You agree NOT to:</p>
+    <ul>
+      <li>Attempt to reverse engineer, decompile, or disassemble the App or its underlying algorithms</li>
+      <li>Use automated tools, bots, or scrapers to access or extract data from the App</li>
+      <li>Attempt to gain unauthorized access to any systems, servers, or databases connected to the App</li>
+      <li>Upload screenshots or content that you do not have the right to share</li>
+      <li>Use the App to process the financial data of third parties without their explicit written consent. Note: technically, Knowvest's OCR feature could process any brokerage screenshot regardless of ownership. Using this feature on another person's financial data without their consent constitutes a violation of these Terms and potentially of the APPI.</li>
+      <li>Interfere with or disrupt the App's functionality or servers</li>
+      <li>Circumvent any security, authentication, or access control measures in the App</li>
+      <li>Misrepresent the App's features or AI-generated content as professional financial advice to third parties</li>
+      <li>Use the App in any manner that violates the FIEA, APPI, PSA, or any other applicable law. <span class="new">Examples of prohibited violations include: (i) using AI-generated fund summaries to provide compensated investment advice to others (FIEA violation); (ii) sharing another user's portfolio screenshots or financial data without consent (APPI violation); (iii) using the App as part of an unlicensed money transfer or payment facilitation scheme (PSA violation).</span></li>
+    </ul>
+  </div>
+
+  <!-- S20 -->
+  <div class="section" id="s20">
+    <h2 class="section-title">20. Intellectual Property</h2>
+    <p>All intellectual property rights in the App, including but not limited to the software code, UI design, brand name "Knowvest," logos, AI prompts, data structures, and documentation, are owned by or licensed to the Operator.</p>
+    <p>You are granted a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial purposes in accordance with these Terms.</p>
+    <p>You may not copy, reproduce, distribute, modify, create derivative works from, publicly display, or commercially exploit any part of the App without the Operator's prior written consent.</p>
+    <p>Any feedback, suggestions, or ideas you provide to us regarding the App may be used by the Operator without obligation to compensate you.</p>
+  </div>
+
+  <!-- S21 -->
+  <div class="section" id="s21">
+    <h2 class="section-title">21. Disclaimer of Warranties</h2>
+    <div class="caps-block">TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:</div>
+    <ul>
+      <li class="new">Warranties of merchantability — meaning we do not guarantee the App is of satisfactory commercial quality — or fitness for a particular purpose — meaning we do not guarantee the App is suitable for any specific use case, including making investment decisions. For example, if a user relies solely on Knowvest's AI summaries to make a major investment decision and suffers a financial loss, this warranty clause clarifies Knowvest is not liable because we never claimed the App was fit for that purpose.</li>
+      <li>Warranties that the App will be uninterrupted, error-free, or free of viruses or harmful components</li>
+      <li>Warranties regarding the accuracy, completeness, reliability, or timeliness of any information provided by the App, including AI-generated fund educational summaries, volatility category indicators, and future value estimates</li>
+      <li class="new">Warranties that the App's fund information is current or reflects the latest regulatory or market conditions. This means we do not guarantee that fund categories, NISA eligibility status, or market data displayed in the App reflects today's actual regulatory environment. Fund classifications and NISA rules change periodically; users must verify current status independently.</li>
+    </ul>
+    <div class="important">AI-generated content is algorithmic and based on general publicly available fund category data. It is NOT verified by a licensed financial professional and should NOT be the sole basis for any investment decision.</div>
+  </div>
+
+  <!-- S22 -->
+  <div class="section" id="s22">
+    <h2 class="section-title">22. Limitation of Liability</h2>
+    <div class="caps-block">TO THE MAXIMUM EXTENT PERMITTED BY THE LAWS OF JAPAN AND ANY OTHER APPLICABLE JURISDICTION, IN NO EVENT SHALL THE OPERATOR BE LIABLE FOR:</div>
+    <ul>
+      <li>Any direct, indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the App</li>
+      <li>Any investment losses, financial decisions, or portfolio outcomes based on information provided by the App</li>
+      <li>Any loss of data, unauthorized access, or security breaches despite reasonable security measures being in place</li>
+      <li>Any inaccuracies in AI-generated fund educational summaries, volatility category indicators, or estimated future value projections</li>
+      <li>Any interruptions to service, including planned maintenance or unexpected downtime</li>
+      <li>The accuracy or completeness of NISA eligibility information displayed in the App</li>
+      <li class="new">Any reliance on AI-generated content labeled as "Informational Summary" as the basis for financial, legal, or tax decisions.</li>
+    </ul>
+    <p>The Operator's total aggregate liability to you for any claim arising under or in connection with these Terms shall not exceed the amount you paid to the Operator (if any) in the 12 months preceding the event giving rise to the claim, or JPY 1,000, whichever is greater.</p>
+    <div class="new-block"><strong>Note on death/personal injury clause:</strong> Nothing in these Terms excludes or limits liability for death or personal injury caused by negligence, fraud, or any other liability that cannot be excluded by law. This is a mandatory legal requirement under Japanese consumer law. It means that even with all our liability limitations above, if Knowvest were somehow found to have caused physical harm through gross negligence, we cannot use these Terms to avoid that responsibility. This is standard boilerplate in all reputable Terms of Use.</div>
+  </div>
+
+  <!-- S23 -->
+  <div class="section" id="s23">
+    <h2 class="section-title">23. Indemnification</h2>
+    <p>You agree to indemnify, defend, and hold harmless the Operator and its affiliates, officers, agents, and representatives from and against any claims, liabilities, damages, losses, costs, and expenses (including reasonable legal fees) arising from:</p>
+    <ul>
+      <li>Your violation of these Terms or the Privacy Policy</li>
+      <li>Your violation of any applicable law or regulation, including the FIEA or APPI</li>
+      <li>Any content you upload to the App, including brokerage screenshots</li>
+      <li>Your use of AI-generated content as the basis for financial decisions</li>
+      <li>Any third-party claims arising from your use of the App</li>
+      <li class="new">Your misrepresentation of Knowvest's AI capabilities or educational summaries to third parties, including presenting AI content as professional financial advice.</li>
+    </ul>
+  </div>
+
+  <!-- S24 -->
+  <div class="section" id="s24">
+    <h2 class="section-title">24. Subscription and Payment Terms</h2>
+    <p>If Knowvest offers a subscription tier ("Standard" or "Premium" as described in the App):</p>
+    <ul>
+      <li>Subscriptions are billed on a recurring basis (monthly or annually) via the Apple App Store or Google Play Store</li>
+      <li>All payments are processed by Apple Inc. or Google LLC. Knowvest does not collect or store your payment card information</li>
+      <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period</li>
+      <li>Refunds are subject to Apple App Store and Google Play Store refund policies, which Knowvest cannot override</li>
+      <li>Subscriptions may be paused or cancelled at any time via your device's Subscription Settings</li>
+      <li>The Operator reserves the right to modify subscription pricing with 30 days' notice. Continued use after the notice period constitutes acceptance of new pricing</li>
+      <li>Upon cancellation, you retain access to paid features until the end of the current billing period. No partial refunds are provided for unused periods</li>
+    </ul>
+  </div>
+
+  <!-- S25 -->
+  <div class="section" id="s25">
+    <h2 class="section-title">25. Service Availability and Modifications</h2>
+    <p>The Operator reserves the right to:</p>
+    <ul>
+      <li>Modify, suspend, or discontinue the App or any feature at any time, with or without notice, for maintenance, improvement, or business reasons</li>
+      <li>Introduce new features or restrict access to existing features</li>
+      <li>Terminate accounts that violate these Terms</li>
+    </ul>
+    <p>We will endeavor to provide reasonable advance notice of material changes that affect your use of the App. However, the Operator shall not be liable for any loss or damage resulting from service interruption or discontinuation.</p>
+  </div>
+
+  <!-- S26 -->
+  <div class="section" id="s26">
+    <h2 class="section-title">26. Termination</h2>
+    <p>These Terms remain in effect until terminated by either party.</p>
+    <p>You may terminate your agreement with these Terms at any time by deleting your account and ceasing to use the App.</p>
+    <p>The Operator may suspend or terminate your access to the App immediately and without notice if:</p>
+    <ul>
+      <li>You breach any provision of these Terms</li>
+      <li>The Operator is required to do so by law or court order</li>
+      <li>The Operator decides to discontinue the App</li>
+    </ul>
+    <p>Upon termination, your license to use the App ceases immediately. Sections 17, 20, 21, 22, 23, 27, and 28 of these Terms shall survive termination.</p>
+  </div>
+
+  <!-- S27 -->
+  <div class="section" id="s27">
+    <h2 class="section-title">27. Governing Law and Dispute Resolution</h2>
+    <p>These Terms and any disputes arising from or in connection with them shall be governed by and construed in accordance with the laws of Japan, without regard to conflict of law principles.</p>
+    <p>You agree that the Tokyo District Court (or the Tokyo Summary Court for claims within its jurisdiction) shall have exclusive jurisdiction over any disputes arising from these Terms or your use of the App.</p>
+    <p>Before initiating formal legal proceedings, both parties agree to make a good-faith effort to resolve disputes through direct negotiation for a period of 30 days from written notice of the dispute.</p>
+  </div>
+
+  <!-- S28 -->
+  <div class="section" id="s28">
+    <h2 class="section-title">28. General Provisions</h2>
+    <h3 class="section-subtitle">28.1 Entire Agreement</h3>
+    <p>These Terms and the Privacy Policy in Part I constitute the entire agreement between you and the Operator regarding your use of the App, and supersede all prior agreements, representations, or understandings.</p>
+    <h3 class="section-subtitle">28.2 Severability</h3>
+    <p>If any provision of these Terms is found to be unenforceable or invalid under applicable law, that provision shall be modified to the minimum extent necessary to make it enforceable, and the remaining provisions shall continue in full force.</p>
+    <h3 class="section-subtitle">28.3 No Waiver</h3>
+    <p>Failure by the Operator to enforce any right or provision of these Terms shall not constitute a waiver of that right or provision.</p>
+    <h3 class="section-subtitle">28.4 Assignment</h3>
+    <p>You may not assign or transfer your rights or obligations under these Terms without the Operator's prior written consent. The Operator may assign these Terms in connection with a merger, acquisition, or sale of assets.</p>
+    <h3 class="section-subtitle">28.5 Language</h3>
+    <p>This document is drafted in English. In the event of any inconsistency between an English version and a Japanese translation, the English version shall prevail unless otherwise required by Japanese law.</p>
+    <h3 class="section-subtitle">28.6 Updates to Terms</h3>
+    <p>We reserve the right to update these Terms at any time. Material changes will be communicated via in-app notification or email at least 14 days before they take effect. Your continued use of the App after the effective date constitutes acceptance.</p>
+  </div>
+
+  <!-- S29 -->
+  <div class="section" id="s29">
+    <h2 class="section-title">29. Contact Information</h2>
+    <table class="policy-table">
+      <tr><td><strong>Application</strong></td><td>Knowvest</td></tr>
+      <tr><td><strong>Operator</strong></td><td>[Your Name / Company Name]</td></tr>
+      <tr><td><strong>Email</strong></td><td class="blue"><a href="mailto:privacy@knowvest.app">privacy@knowvest.app</a></td></tr>
+      <tr><td><strong>Response Time</strong></td><td>Within 5 business days</td></tr>
+      <tr><td><strong>Languages Accepted</strong></td><td>English and Japanese</td></tr>
+      <tr><td><strong>PPC Complaints</strong></td><td><a href="https://www.ppc.go.jp/en/" target="_blank">https://www.ppc.go.jp/en/</a></td></tr>
+      <tr><td><strong>FSA Information</strong></td><td><a href="https://www.fsa.go.jp/en/" target="_blank">https://www.fsa.go.jp/en/</a></td></tr>
+    </table>
+  </div>
+
+  <!-- ══ APPENDIX ══ -->
+  <div class="appendix" id="appendix">
+    <div class="appendix-title">APPENDIX — Developer &amp; Operator To-Do List</div>
+    <div class="appendix-sub">Action items required before or after public launch, derived from this policy review</div>
+
+    <div class="todo-group">
+      <div class="todo-group-title">A. Before Launch (Critical)</div>
+      <div style="font-size:13px;color:#888780;margin-bottom:10px;font-weight:500;">A1. Legal &amp; Identity</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Fill in Operator name, registered address in Japan, and contact email throughout this document</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Create a dedicated privacy email address: privacy@knowvest.app (or similar)</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Have a qualified Japanese legal professional review this document before public release</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">A2. App UI — Required Labels</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Add "Informational Summary" label to every screen displaying AI-generated content (required under Section 17.3)</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Add disclaimer text on the fund detail screen: "AI summaries are for educational purposes only and do not constitute financial advice"</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Ensure Settings &gt; About / Legal page links to the full Privacy Policy and Terms of Use</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">A3. Gemini AI Prompt Updates</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Update the Gemini system prompt to explicitly prohibit: "buy", "sell", "should", "recommend", "invest in", or equivalent actionable language</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Update the Gemini prompt to never assert specific future price predictions with certainty</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Test Gemini outputs against these constraints before launch</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">A4. OCR &amp; Data Handling</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Remove any claim that "PII is filtered before being sent to Gemini" from all marketing materials if not implemented. Use the accurate statement from Section 3.3.</div>
+      <div class="todo-item critical"><span class="todo-badge badge-critical">Critical</span>Add clear user-facing warning before OCR scanning: "Please crop your screenshot to show only fund names. Do not include account numbers or personal details."</div>
+    </div>
+
+    <div class="todo-group">
+      <div class="todo-group-title">B. After Launch (Planned Features)</div>
+      <div style="font-size:13px;color:#888780;margin-bottom:10px;font-weight:500;">B1. Account &amp; Data</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Implement the OCR consent flag (hasConsentedToOCR) in app state — required by Section 7.2 and the Privacy Shield flow</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Build automated deletion confirmation notification when user deletes account (referenced in Section 7.2)</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Implement Right to Correction feature (in-app fund data editing) — referenced in Section 9</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Build CSV/JSON portfolio export for data portability — referenced in Section 9 as a planned Standard tier feature</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">B2. Security</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Implement Firebase App Check to verify only genuine app instances access the backend (referenced in Section 8)</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Conduct a security audit before reaching 1,000 active users — APPI breach notification is mandatory above this threshold</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">B3. Notifications &amp; Policy Archive</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Build in-app notification system for policy update announcements (referenced in Section 12)</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Create a policy version archive page on the Knowvest website (referenced in Section 12)</div>
+      <div style="font-size:13px;color:#888780;margin:12px 0 8px;font-weight:500;">B4. Gemini API — Free Tier Risk</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Evaluate upgrading to a paid Google Gemini API tier with a DPA preventing Google from using submitted prompts for model training</div>
+      <div class="todo-item planned"><span class="todo-badge badge-planned">Planned</span>Once upgraded, update Section 5.2 to remove the free-tier data retention warning</div>
+    </div>
+
+    <div class="todo-group">
+      <div class="todo-group-title">C. Marketing &amp; Social Media Guidelines</div>
+      <p style="font-size:13px;color:#444;margin-bottom:10px;">Derived from lawsuit research (SEC v. Delphia, SEC v. Global Predictions, and AI-washing case precedents):</p>
+      <div class="todo-item marketing"><span class="todo-badge badge-marketing">Marketing</span>Never describe Knowvest as an "AI financial advisor" or "AI investment advisor" in any marketing material</div>
+      <div class="todo-item marketing"><span class="todo-badge badge-marketing">Marketing</span>Never claim the AI "predicts" market movements or fund performance</div>
+      <div class="todo-item marketing"><span class="todo-badge badge-marketing">Marketing</span>Always pair any mention of "AI" with the qualifier "educational" or "informational" in marketing copy</div>
+      <div class="todo-item marketing"><span class="todo-badge badge-marketing">Marketing</span>App Store descriptions must accurately reflect the App's actual capabilities — do not overstate AI functionality</div>
+      <div class="todo-item marketing"><span class="todo-badge badge-marketing">Marketing</span>TikTok and Threads content must include the disclaimer: "Knowvest provides educational fund summaries only, not financial advice" in any video or post demonstrating the AI feature</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="doc-footer">
+    <strong>Knowvest</strong> — Privacy Policy &amp; Terms of Use | Version 2.0 | April 2026
+    <br>
+    <span class="legal-warning">⚠ This document must be reviewed by a qualified Japanese legal professional before public release.</span>
+  </div>
+
+</div><!-- /container -->
+
+<!-- Back to top -->
+<a href="#top" class="back-to-top" title="Back to top">↑</a>
+
+</body>
+</html>
